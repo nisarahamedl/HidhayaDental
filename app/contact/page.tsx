@@ -61,7 +61,7 @@ export default function ContactPage() {
             <article className="card p-8">
               <h3 className="text-xl font-bold" style={{ color: "var(--navy)" }}>Clinic Hours</h3>
               <dl className="mt-4 text-sm space-y-3">
-                <div><dt className="font-semibold" style={{ color: "var(--navy)" }}>Monday – Saturday</dt><dd className="mt-1 text-slate-600">10:00 AM – 1:30 PM &amp; 5:00 PM – 9:30 PM</dd></div>
+                <div><dt className="font-semibold" style={{ color: "var(--navy)" }}>Monday – Saturday</dt><dd className="mt-1 text-slate-600">10:00 AM – 1:30 PM &amp; 6:00 PM – 9:30 PM</dd></div>
                 <div className="pt-3 border-t border-slate-100"><dt className="font-semibold" style={{ color: "var(--navy)" }}>Sunday</dt><dd className="mt-1 text-red-600 font-medium">Closed</dd></div>
               </dl>
             </article>

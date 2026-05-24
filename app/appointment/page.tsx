@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Book an Appointment | Hidhaya Dental Clinic – Villapuram, Madurai",
-  description: "Book your dental appointment at Hidhaya Dental Clinic, Villapuram, Madurai. Call +91 8754957247. Open Mon–Sat, 10 AM–1:30 PM & 5 PM–9:30 PM.",
+  description: "Book your dental appointment at Hidhaya Dental Clinic, Villapuram, Madurai. Call +91 8754957247. Open Mon–Sat, 10 AM–1:30 PM & 6 PM–9:30 PM.",
   keywords: ["book dental appointment Madurai", "dentist appointment Villapuram", "dental clinic timings Madurai", "Hidhaya Dental appointment"],
   openGraph: { title: "Book an Appointment | Hidhaya Dental Clinic", description: "Call to book your appointment. Walk-ins welcome during clinic hours.", type: "website", locale: "en_IN" },
 };
@@ -45,7 +45,7 @@ export default function AppointmentPage() {
                 <h3 className="text-lg font-bold" style={{ color: "var(--navy)" }}>Clinic Timings</h3>
               </div>
               <dl className="mt-5 space-y-3 text-sm">
-                <div><dt className="font-semibold" style={{ color: "var(--navy)" }}>Monday – Saturday</dt><dd className="mt-1 text-slate-600">Morning: 10:00 AM – 1:30 PM</dd><dd className="text-slate-600">Evening: 5:00 PM – 9:30 PM</dd></div>
+                <div><dt className="font-semibold" style={{ color: "var(--navy)" }}>Monday – Saturday</dt><dd className="mt-1 text-slate-600">Morning: 10:00 AM – 1:30 PM</dd><dd className="text-slate-600">Evening: 6:00 PM – 9:30 PM</dd></div>
                 <div className="pt-3 border-t border-slate-100"><dt className="font-semibold" style={{ color: "var(--navy)" }}>Sunday</dt><dd className="mt-1 text-red-600 font-medium">Closed</dd></div>
               </dl>
             </article>

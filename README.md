@@ -104,7 +104,7 @@ Reusable classes: `.section-padding`, `.container-narrow`, `.card`,
 | Phone         | +91 8754957247 (tel: `+918754957247`)                         |
 | Email         | hidhaya@hidhayadental.com                                     |
 | WhatsApp      | https://wa.me/918754957247                                    |
-| Hours         | Mon–Sat 10:00 AM – 1:30 PM & 5:00 PM – 9:30 PM, Sun closed    |
+| Hours         | Mon–Sat 10:00 AM – 1:30 PM & 6:00 PM – 9:30 PM, Sun closed    |
 
 To update any of these globally, search the codebase for the value.
 

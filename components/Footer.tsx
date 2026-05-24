@@ -85,7 +85,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5 mt-0.5 shrink-0" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
-                <span>Mon–Sat: 10:00 AM – 1:30 PM &amp; 5:00 PM – 9:30 PM</span>
+                <span>Mon–Sat: 10:00 AM – 1:30 PM &amp; 6:00 PM – 9:30 PM</span>
               </li>
             </ul>
           </div>

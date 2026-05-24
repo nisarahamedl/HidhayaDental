@@ -169,7 +169,7 @@ export default function Navbar() {
             </span>
             <div className="text-sm leading-tight">
               <div className="opacity-80 text-xs uppercase tracking-wide">Opening Hours</div>
-              <div className="font-semibold">Mon–Sat: 10AM–1:30PM &amp; 5–9:30PM</div>
+              <div className="font-semibold">Mon–Sat: 10AM–1:30PM &amp; 6–9:30PM</div>
             </div>
           </div>
           <div className="flex items-center gap-3 py-4 sm:pl-6">

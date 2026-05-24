@@ -37,6 +37,7 @@ const specialists = [
   { title: "Endodontist", focus: "Advanced RCT", desc: "Specialized root canal procedures for complex cases." },
   { title: "Periodontist", focus: "Gum Surgeries", desc: "Advanced gum treatments and surgical procedures for periodontal disease." },
   { title: "Oral Surgeon", focus: "Wisdom Tooth Removal", desc: "Surgical extraction of impacted or problematic wisdom teeth." },
+  { title: "Pedodontist", focus: "Children's Dentistry", desc: "Specialized dental care for infants, children, and teens in a gentle, child-friendly way." },
 ];
 
 type Service = { title: string; desc: string; icon: React.ReactNode };
